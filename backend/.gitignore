@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/uploads/
+data/thumbs/
+data/media/
+data/gallery.json
+data/profiles.json
+*.pt

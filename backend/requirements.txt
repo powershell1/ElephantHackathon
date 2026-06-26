@@ -1,0 +1,14 @@
+# Install torch + torchvision FIRST from the CUDA wheel index, then this file:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+# (pick the cu12x matching your driver; CPU-only: --index-url .../whl/cpu)
+fastapi
+uvicorn[standard]
+python-multipart
+# miewid-msv3's remote code targets the transformers 4.x API (the 5.x tied-weights
+# loader breaks it with: 'MiewIdNet' object has no attribute 'all_tied_weights_keys')
+transformers==4.49.0
+timm
+ultralytics
+pillow
+numpy
+huggingface_hub
